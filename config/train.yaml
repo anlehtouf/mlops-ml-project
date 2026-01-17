@@ -1,0 +1,14 @@
+data:
+  kind: "iris"   # "iris" (baseline) ou "csv" (extension)
+  path: "data/dataset.csv"
+  target: "target"
+
+split:
+  test_size: 0.2
+  random_state: 42
+
+model:
+  name: "logistic_regression"
+  max_iter: 2000
+
+artifacts_dir: "artifacts"
