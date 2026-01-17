@@ -1,4 +1,6 @@
 import json
+import sys
+
 from pathlib import Path
 
 import joblib
@@ -7,6 +9,8 @@ import yaml
 from sklearn.metrics import accuracy_score, f1_score, confusion_matrix
 from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
+ROOT_DIR = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT_DIR))
 
 from src.data import load_dataset
 from src.features import build_numeric_preprocess
